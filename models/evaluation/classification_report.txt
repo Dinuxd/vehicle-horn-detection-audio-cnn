@@ -1,0 +1,21 @@
+Final test metrics
+Accuracy : 0.9990
+Precision: 0.9976
+Recall   : 0.9988
+F1-score : 0.9982
+ROC AUC  : 0.9997
+
+Classification report
+              precision    recall  f1-score   support
+
+    not-horn     0.9996    0.9991    0.9994      2319
+        horn     0.9976    0.9988    0.9982       825
+
+    accuracy                         0.9990      3144
+   macro avg     0.9986    0.9990    0.9988      3144
+weighted avg     0.9990    0.9990    0.9990      3144
+
+
+Confusion matrix
+[[2317    2]
+ [   1  824]]

@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML data and generated artifacts
+data/
+dataset/
+datasets/
+raw/
+processed/
+outputs/
+output/
+runs/
+logs/
+checkpoints/
+weights/
+artifacts/
+
+# Trained model and binary artifacts
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# Final lightweight artifacts included for reproducible inference
+!models/
+!models/horn_cnn_best.keras
+!models/horn_model.tflite
+!models/norm_stats.npz
+!models/evaluation/
+!models/evaluation/*.txt
+!models/evaluation/*.png
+
+# Large media datasets
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
