@@ -37,6 +37,7 @@ The classifier is a compact CNN:
 - Optimizer: Adam
 - Loss: binary cross entropy
 - Checkpointing: best validation loss
+- Dataset source: local prepared dataset using HornBase as one external source, with additional prepared/augmented hard-negative audio
 
 ## Evaluation Summary
 

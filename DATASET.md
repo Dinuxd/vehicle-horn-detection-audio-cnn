@@ -17,6 +17,19 @@ The working local dataset used for the final training run contained:
 
 The positive class contains vehicle horn clips. The negative class contains non-horn audio used as hard negatives so the model does not simply learn "loud sound" as horn.
 
+## External Dataset Source
+
+Part of the horn/not-horn dataset was based on HornBase:
+
+- Dataset: HornBase - A Car Horns Dataset
+- Source: https://data.mendeley.com/datasets/y5stjsnp8s/2
+- DOI: https://doi.org/10.17632/y5stjsnp8s.2
+- Version: 2
+- Published: 6 February 2024
+- License: CC BY 4.0
+
+HornBase contains 1080 one-second audio files for car horn classification in traffic environments, balanced into `horn` and `not horn` classes. The local training set used in this repository also includes prepared, augmented, and hard-negative audio collected/organized for the final model workflow.
+
 ## Preprocessing
 
 - Audio is loaded as mono.
@@ -27,4 +40,4 @@ The positive class contains vehicle horn clips. The negative class contains non-
 
 ## Data Release Note
 
-This cleaned GitHub repository includes the trained lightweight artifacts and evaluation outputs, but not the raw audio clips. If the dataset is later published on Kaggle, Zenodo, or Hugging Face, add the citation/link here before using it as a public dataset reference.
+This cleaned GitHub repository includes the trained lightweight artifacts and evaluation outputs, but not the raw audio clips. Keep the external HornBase citation when describing the dataset, and cite any additional local/public dataset release if it is later published on Kaggle, Zenodo, or Hugging Face.

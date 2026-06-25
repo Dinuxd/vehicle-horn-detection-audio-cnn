@@ -130,7 +130,7 @@ python raspberry_pi/live_detect_pi.py
 
 ## Dataset
 
-The raw audio dataset is not included in this repository because audio datasets can be large and may contain recording/privacy constraints. See `DATASET.md` for the dataset structure used during training.
+The raw audio dataset is not included in this repository because audio datasets can be large and may contain recording/privacy constraints. Part of the dataset was based on HornBase - A Car Horns Dataset from Mendeley Data (`DOI: 10.17632/y5stjsnp8s.2`). See `DATASET.md` for the dataset structure and source details used during training.
 
 ## Notes
 
